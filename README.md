@@ -1,6 +1,6 @@
-# Python — Intermediate Guide
+# Python - Intermediate Guide
 
-A hands-on, code-first walkthrough of intermediate Python concepts: conditionals, dictionaries, functions, classes, file handling & exceptions, and automated testing — plus bonus material on data visualization and machine learning basics.
+A hands-on, code-first walkthrough of intermediate Python concepts: conditionals, dictionaries, functions, classes, file handling & exceptions, and automated testing, plus bonus material on data visualization and machine learning basics.
 
 > **Note:** This repo assumes you already know Python fundamentals (variables, strings, basic loops, lists). It picks up from there. If you're brand new to Python, work through a beginner resource first (e.g. the early chapters of *Python Crash Course*), then come back here.
 
