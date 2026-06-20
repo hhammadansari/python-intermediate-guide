@@ -1,0 +1,13 @@
+- RNN : Recurrent Neural Networks (RNNs) are a type of artificial neural network designed to process sequential data, where the order of information is important. Unlike traditional neural networks, RNNs have internal memory that allows them to consider previous inputs when processing current data. This helps them understand context and dependencies within a sequence
+
+- LSTM () : A type of RNN that solves the vanishing gradirent problem
+
+- CNN : 
+
+- Convolution : Detect edges texture and shapes
+- Pooling : reduces the size without losing any key feature
+- Dense : fully connected layer 
+
+- Datasize: total no of data points you have
+
+a range of motion of her cake

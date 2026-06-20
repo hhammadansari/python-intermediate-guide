@@ -1,0 +1,15 @@
+Types of charts:
+
+- Bar charts: Comparing categories using vertical bars. (Numerical vs Categorial most generally)
+
+- Line plot: It shows trends overtime of a continuous data. (eg. Trading)
+
+- Historgam: Is a type of bar chart and it shows how often each range of value occur in a data set instead of plotting individual values, it groups the data into intervals and shows the frequency of data point in each bin/box
+
+- Pie chart
+
+- Scatter plot: A scatter plot is a type of chart used to display values for two variables, showing their relationship. Each point represents an observation, with its position determined by the values of the variables on the x and y axes. It mainly used to explore relationships or co relationships between two variables.
+
+- Box plot: 
+
+- Violen: It shows distribution of numerical variables at different values.

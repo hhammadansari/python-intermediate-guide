@@ -1,0 +1,14 @@
+What is linear regression?
+//
+// Linear regression is a statistical method used to model the relationship between a dependent variable and one or more independent variables. The goal is to find the best-fitting line (or hyperplane in higher dimensions) that predicts the dependent variable based on the values of the independent variables. The equation of a simple linear regression model can be expressed as:
+//
+// Y = β0 + β1 * X1 + β2 * X2 + ... + βn * Xn + ε
+//
+// Where:
+// - Y is the dependent variable
+// - β0 is the intercept (constant term)
+// - β1, β2, ..., βn are the coefficients for each independent variable
+// - X1, X2, ..., Xn are the independent variables
+// - ε is the error term (residuals)
+//
+// Linear regression can be used for both prediction and inference, allowing us to understand how changes in independent variables affect the dependent variable.
